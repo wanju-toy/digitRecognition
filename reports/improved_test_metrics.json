@@ -1,0 +1,70 @@
+{
+  "model": "runs/train/YOLOv5_improved/weights/best.pt",
+  "split": "test",
+  "imgsz": 640,
+  "augment": false,
+  "overall": {
+    "metrics/precision(B)": 0.828845554917636,
+    "metrics/recall(B)": 0.829019732718003,
+    "metrics/mAP50(B)": 0.7882361406981215,
+    "metrics/mAP50-95(B)": 0.41154913287777606,
+    "fitness": 0.41154913287777606
+  },
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "huoxiang1",
+      "precision": 0.7697889622014528,
+      "recall": 0.7698961937716263,
+      "f1": 0.7698425742524614,
+      "map50": 0.7107681953837661,
+      "map50_95": 0.38181161321578777
+    },
+    {
+      "class_id": 1,
+      "class_name": "huoxiang2",
+      "precision": 0.8336954281352335,
+      "recall": 0.8339100346020761,
+      "f1": 0.8338027175596525,
+      "map50": 0.7835637207508331,
+      "map50_95": 0.40192703020300213
+    },
+    {
+      "class_id": 2,
+      "class_name": "huoxiang3",
+      "precision": 0.8078396202354667,
+      "recall": 0.8065630397236615,
+      "f1": 0.8072008252548619,
+      "map50": 0.7716693671990295,
+      "map50_95": 0.3936516794596225
+    },
+    {
+      "class_id": 3,
+      "class_name": "huoxiang4",
+      "precision": 0.8717834842686276,
+      "recall": 0.8734835355285961,
+      "f1": 0.8726326818951449,
+      "map50": 0.842695198728441,
+      "map50_95": 0.43401979705916016
+    },
+    {
+      "class_id": 4,
+      "class_name": "huoxiang5",
+      "precision": 0.8596537963100218,
+      "recall": 0.8583765112262521,
+      "f1": 0.8590146789635954,
+      "map50": 0.8217515823064305,
+      "map50_95": 0.42241830373488726
+    },
+    {
+      "class_id": 5,
+      "class_name": "huoxiang6",
+      "precision": 0.8303120383550139,
+      "recall": 0.8318890814558059,
+      "f1": 0.8310998117814578,
+      "map50": 0.7989687798202291,
+      "map50_95": 0.4354663735941961
+    }
+  ],
+  "save_dir": "C:\\Users\\hp.LAPTOP-EF3AKNRE\\Documents\\deepseek-harness\\default-workspace\\人工智能识别实践作业说明\\digitRecognition-git\\runs\\test\\improved_test"
+}

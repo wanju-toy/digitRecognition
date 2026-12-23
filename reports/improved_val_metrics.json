@@ -1,0 +1,70 @@
+{
+  "model": "runs/train/YOLOv5_improved/weights/best.pt",
+  "split": "test",
+  "imgsz": 640,
+  "augment": false,
+  "overall": {
+    "metrics/precision(B)": 0.9919375427671541,
+    "metrics/recall(B)": 0.992679502859855,
+    "metrics/mAP50(B)": 0.9926830262541162,
+    "metrics/mAP50-95(B)": 0.5794209990993652,
+    "fitness": 0.5794209990993652
+  },
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "huoxiang1",
+      "precision": 0.9887937034858225,
+      "recall": 0.989100817438692,
+      "f1": 0.9889472366189787,
+      "map50": 0.9920300486657575,
+      "map50_95": 0.5432094504143694
+    },
+    {
+      "class_id": 1,
+      "class_name": "huoxiang2",
+      "precision": 0.990970908361782,
+      "recall": 0.9916201117318436,
+      "f1": 0.9912954037553459,
+      "map50": 0.9945725670405912,
+      "map50_95": 0.5744399652121087
+    },
+    {
+      "class_id": 2,
+      "class_name": "huoxiang3",
+      "precision": 0.9912448481391438,
+      "recall": 0.9917355371900827,
+      "f1": 0.9914901319540419,
+      "map50": 0.9916115702479338,
+      "map50_95": 0.5815390326397412
+    },
+    {
+      "class_id": 3,
+      "class_name": "huoxiang4",
+      "precision": 0.996131830430092,
+      "recall": 0.9972602739726028,
+      "f1": 0.9966957327998544,
+      "map50": 0.9945068493150684,
+      "map50_95": 0.6056484867813341
+    },
+    {
+      "class_id": 4,
+      "class_name": "huoxiang5",
+      "precision": 0.9929488274147372,
+      "recall": 0.9944903581267218,
+      "f1": 0.9937189949368553,
+      "map50": 0.993986878352907,
+      "map50_95": 0.579049303424296
+    },
+    {
+      "class_id": 5,
+      "class_name": "huoxiang6",
+      "precision": 0.9915351387713474,
+      "recall": 0.991869918699187,
+      "f1": 0.9917025004814317,
+      "map50": 0.989390243902439,
+      "map50_95": 0.5926397561243405
+    }
+  ],
+  "save_dir": "C:\\Users\\hp.LAPTOP-EF3AKNRE\\Documents\\deepseek-harness\\default-workspace\\人工智能识别实践作业说明\\digitRecognition-git\\runs\\test\\improved_val"
+}
