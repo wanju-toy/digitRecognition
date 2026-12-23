@@ -1,0 +1,70 @@
+{
+  "model": "runs/train/YOLOv5/weights/best.pt",
+  "split": "test",
+  "imgsz": 800,
+  "augment": false,
+  "overall": {
+    "metrics/precision(B)": 0.9916491535281037,
+    "metrics/recall(B)": 0.993098748894087,
+    "metrics/mAP50(B)": 0.9928192622945752,
+    "metrics/mAP50-95(B)": 0.5582562205462996,
+    "fitness": 0.5582562205462996
+  },
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "huoxiang1",
+      "precision": 0.9886077152624775,
+      "recall": 0.989100817438692,
+      "f1": 0.9888542048779885,
+      "map50": 0.98957102361357,
+      "map50_95": 0.510376348483905
+    },
+    {
+      "class_id": 1,
+      "class_name": "huoxiang2",
+      "precision": 0.990929119267399,
+      "recall": 0.9916201117318436,
+      "f1": 0.9912744950812785,
+      "map50": 0.9893016759776535,
+      "map50_95": 0.5532088033688891
+    },
+    {
+      "class_id": 2,
+      "class_name": "huoxiang3",
+      "precision": 0.9911878164227336,
+      "recall": 0.9917355371900827,
+      "f1": 0.9914616011610135,
+      "map50": 0.9941886928250565,
+      "map50_95": 0.5776899158393537
+    },
+    {
+      "class_id": 3,
+      "class_name": "huoxiang4",
+      "precision": 0.9990231705152623,
+      "recall": 1.0,
+      "f1": 0.9995113465921028,
+      "map50": 0.995,
+      "map50_95": 0.5778227590268565
+    },
+    {
+      "class_id": 4,
+      "class_name": "huoxiang5",
+      "precision": 0.9862989183154152,
+      "recall": 0.9915560812044454,
+      "f1": 0.9889205129581555,
+      "map50": 0.9948630136986302,
+      "map50_95": 0.5531744005176866
+    },
+    {
+      "class_id": 5,
+      "class_name": "huoxiang6",
+      "precision": 0.9938481813853343,
+      "recall": 0.994579945799458,
+      "f1": 0.9942139289435369,
+      "map50": 0.9939911676525403,
+      "map50_95": 0.5772650960411064
+    }
+  ],
+  "save_dir": "C:\\Users\\hp.LAPTOP-EF3AKNRE\\Documents\\deepseek-harness\\default-workspace\\人工智能识别实践作业说明\\digitRecognition-git\\runs\\test\\val_800"
+}

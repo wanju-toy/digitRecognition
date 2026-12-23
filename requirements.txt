@@ -1,0 +1,23 @@
+# Environment used for the report (Windows, NVIDIA RTX 4050 Laptop GPU, CUDA 12.1 wheels).
+# Install PyTorch from the CUDA index, e.g.:
+#   pip install torch==2.2.2+cu121 torchvision==0.17.2+cu121 --index-url https://download.pytorch.org/whl/cu121
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.2.2+cu121
+torchvision==0.17.2+cu121
+numpy==1.26.4
+opencv-python==4.10.0.84
+pillow==13.0.0
+matplotlib==3.11.2
+scipy==1.17.1
+PyYAML==6.0.5
+requests==2.34.2
+psutil==7.2.2
+polars==2.2.0
+ultralytics-thop==2.2.6
+prettytable==3.19.0
+tqdm==4.70.2
+pandas==3.0.6
+seaborn==0.13.2
+
+# Annotation tool (optional; used for the LabelImg screenshots in the report)
+labelImg==1.8.6

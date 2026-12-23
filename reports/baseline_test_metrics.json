@@ -1,0 +1,70 @@
+{
+  "model": "runs/train/YOLOv5/weights/best.pt",
+  "split": "test",
+  "imgsz": 640,
+  "augment": false,
+  "overall": {
+    "metrics/precision(B)": 0.8192633116961466,
+    "metrics/recall(B)": 0.8195016423634182,
+    "metrics/mAP50(B)": 0.7655879300078637,
+    "metrics/mAP50-95(B)": 0.39121629824356413,
+    "fitness": 0.39121629824356413
+  },
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "huoxiang1",
+      "precision": 0.7732556664300329,
+      "recall": 0.773356401384083,
+      "f1": 0.7733060306264903,
+      "map50": 0.7053995244867557,
+      "map50_95": 0.3647954241819607
+    },
+    {
+      "class_id": 1,
+      "class_name": "huoxiang2",
+      "precision": 0.8233647533958055,
+      "recall": 0.8235294117647058,
+      "f1": 0.8234470743488893,
+      "map50": 0.7633113590828113,
+      "map50_95": 0.38294292625335
+    },
+    {
+      "class_id": 2,
+      "class_name": "huoxiang3",
+      "precision": 0.8198382446267234,
+      "recall": 0.8186528497409327,
+      "f1": 0.8192451183865522,
+      "map50": 0.7659821807274113,
+      "map50_95": 0.39041256633366545
+    },
+    {
+      "class_id": 3,
+      "class_name": "huoxiang4",
+      "precision": 0.8628222174167235,
+      "recall": 0.8648180242634316,
+      "f1": 0.863818968040764,
+      "map50": 0.8145459935726482,
+      "map50_95": 0.3974379375021947
+    },
+    {
+      "class_id": 4,
+      "class_name": "huoxiang5",
+      "precision": 0.8267881911545149,
+      "recall": 0.8255613126079447,
+      "f1": 0.8261742963992132,
+      "map50": 0.7662920379734834,
+      "map50_95": 0.40394503265208115
+    },
+    {
+      "class_id": 5,
+      "class_name": "huoxiang6",
+      "precision": 0.8095107971530799,
+      "recall": 0.8110918544194108,
+      "f1": 0.8103005545478184,
+      "map50": 0.777996484204073,
+      "map50_95": 0.40776390253813294
+    }
+  ],
+  "save_dir": "C:\\Users\\hp.LAPTOP-EF3AKNRE\\Documents\\deepseek-harness\\default-workspace\\人工智能识别实践作业说明\\digitRecognition-git\\runs\\test\\baseline_test"
+}

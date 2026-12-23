@@ -1,0 +1,70 @@
+{
+  "model": "runs/train/YOLOv5/weights/best.pt",
+  "split": "test",
+  "imgsz": 800,
+  "augment": true,
+  "overall": {
+    "metrics/precision(B)": 0.9906956674329278,
+    "metrics/recall(B)": 0.9920201277994337,
+    "metrics/mAP50(B)": 0.9915962551142724,
+    "metrics/mAP50-95(B)": 0.5570924875622297,
+    "fitness": 0.5570924875622297
+  },
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "huoxiang1",
+      "precision": 0.9884829323359152,
+      "recall": 0.989100817438692,
+      "f1": 0.9887917783599124,
+      "map50": 0.9899193026932958,
+      "map50_95": 0.5060337937789836
+    },
+    {
+      "class_id": 1,
+      "class_name": "huoxiang2",
+      "precision": 0.9882032205716476,
+      "recall": 0.9888268156424581,
+      "f1": 0.9885149197598337,
+      "map50": 0.9873786601801443,
+      "map50_95": 0.5562836452283116
+    },
+    {
+      "class_id": 2,
+      "class_name": "huoxiang3",
+      "precision": 0.9905541149909062,
+      "recall": 0.9917355371900827,
+      "f1": 0.9911444740333641,
+      "map50": 0.9945288058450114,
+      "map50_95": 0.5804897165444143
+    },
+    {
+      "class_id": 3,
+      "class_name": "huoxiang4",
+      "precision": 0.9993835260459164,
+      "recall": 1.0,
+      "f1": 0.9996916679836295,
+      "map50": 0.995,
+      "map50_95": 0.5715840874808906
+    },
+    {
+      "class_id": 4,
+      "class_name": "huoxiang5",
+      "precision": 0.9862856889602176,
+      "recall": 0.9905876778261818,
+      "f1": 0.9884320024893761,
+      "map50": 0.9887304170135472,
+      "map50_95": 0.5475021196561379
+    },
+    {
+      "class_id": 5,
+      "class_name": "huoxiang6",
+      "precision": 0.9912645216929636,
+      "recall": 0.991869918699187,
+      "f1": 0.9915671277904553,
+      "map50": 0.9940203449536357,
+      "map50_95": 0.5806615626846402
+    }
+  ],
+  "save_dir": "C:\\Users\\hp.LAPTOP-EF3AKNRE\\Documents\\deepseek-harness\\default-workspace\\人工智能识别实践作业说明\\digitRecognition-git\\runs\\test\\val_800_tta"
+}
